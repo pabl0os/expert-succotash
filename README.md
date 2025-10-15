@@ -1,0 +1,1 @@
+Esto es solo un pequeño proyecto para entender como funciona el ecalamiento, traslacion y rotacion de una figura de la materia de graficacion de la universidad Instituto Tecnológico de León 
